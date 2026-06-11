@@ -20,6 +20,9 @@ zsh_plugins=${ZDOTDIR:-~}/.zsh_plugins
 fpath=(${ZDOTDIR:-~}/.antidote/functions $fpath)
 autoload -Uz antidote
 
+autoload -Uz compinit
+compinit
+
 if [[ ! ${zsh_plugins}.zsh -nt ${zsh_plugins}.txt ]]; then
   antidote bundle <${zsh_plugins}.txt >|${zsh_plugins}.zsh
 fi
@@ -56,3 +59,6 @@ if command -v z &> /dev/null; then
 fi
 
 alias activate="source .venv/bin/activate"
+
+# Vite+ bin (https://viteplus.dev)
+. "$HOME/.vite-plus/env"
