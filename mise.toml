@@ -1,0 +1,64 @@
+min_version = "2026.10.3"
+
+[settings]
+dotfiles.root = "~/dotfiles"
+
+[bootstrap]
+dotfile_groups = ["home", "ghostty", "zsh", "starship", "atuin", "mise"]
+
+[bootstrap.packages]
+"brew:atuin"    = "latest"
+"brew:bat"      = "latest"
+"brew:eza"      = "latest"
+"brew:fd"       = "latest"
+"brew:fzf"      = "latest"
+"brew:gh"       = "latest"
+"brew:git"      = "latest"
+"brew:just"     = "latest"
+"brew:jq"       = "latest"
+"brew:mise"     = "latest"
+"brew:neovim"   = "latest"
+"brew:ripgrep"  = "latest"
+"brew:starship" = "latest"
+"brew:tmux"     = "latest"
+"brew:uv"       = "latest"
+"brew:yazi"     = "latest"
+"brew:zoxide"   = "latest"
+
+"brew-cask:docker-desktop" = { os = "macos" }
+"brew-cask:ghostty"        = { os = "macos" }
+"brew-cask:google-chrome"  = { os = "macos" }
+"brew-cask:obsidian"       = { os = "macos" }
+"brew-cask:spotify"        = { os = "macos" }
+"brew-cask:zed"            = { os = "macos" }
+
+"apt:git" = { os = "linux" }
+"apt:zsh" = { os = "linux" }
+
+[bootstrap.repos]
+"~/.antidote" = { url = "https://github.com/mattmc3/antidote.git" }
+
+[bootstrap.mise_shell_activate]
+zprofile = "shims"
+zshrc = false
+
+[bootstrap.user]
+login_shell = "/bin/zsh"
+
+[dotfile_groups.home]
+root = "home"
+
+[dotfile_groups.ghostty]
+root = "ghostty"
+
+[dotfile_groups.zsh]
+root = "zsh"
+
+[dotfile_groups.starship]
+root = "starship"
+
+[dotfile_groups.atuin]
+root = "atuin"
+
+[dotfile_groups.mise]
+root = "mise"

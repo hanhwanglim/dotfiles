@@ -40,7 +40,6 @@ export PATH=$PATH:/usr/local/go/bin
 eval "$(starship init zsh)"
 eval "$(atuin init zsh)"
 eval "$(zoxide init zsh)"
-eval "$(mise activate zsh)"
 
 # Aliases - Modern alternatives
 if command -v eza &> /dev/null; then
@@ -62,3 +61,14 @@ alias activate="source .venv/bin/activate"
 
 # Vite+ bin (https://viteplus.dev)
 . "$HOME/.vite-plus/env"
+
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:/Users/han/.lmstudio/bin"
+# End of LM Studio CLI section
+
+
+# opencode
+export PATH="$PATH:/Users/han/.opencode/bin"
+
+# mise
+eval "$(mise activate zsh)"
