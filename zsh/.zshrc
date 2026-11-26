@@ -51,6 +51,13 @@ fi
 
 if command -v bat &> /dev/null; then 
 	alias cat="bat"
+elif command -v batcat &> /dev/null; then
+	alias bat="batcat"
+	alias cat="batcat"
+fi
+
+if ! command -v fd &> /dev/null && command -v fdfind &> /dev/null; then
+	alias fd="fdfind"
 fi
 
 if command -v z &> /dev/null; then 
@@ -60,7 +67,7 @@ fi
 alias activate="source .venv/bin/activate"
 
 # Vite+ bin (https://viteplus.dev)
-. "$HOME/.vite-plus/env"
+[[ -f "$HOME/.vite-plus/env" ]] && . "$HOME/.vite-plus/env"
 
 # Added by LM Studio CLI (lms)
 export PATH="$PATH:/Users/han/.lmstudio/bin"

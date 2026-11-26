@@ -7,23 +7,22 @@ dotfiles.root = "~/dotfiles"
 dotfile_groups = ["home", "ghostty", "zsh", "starship", "atuin", "mise"]
 
 [bootstrap.packages]
-"brew:atuin"    = "latest"
-"brew:bat"      = "latest"
-"brew:eza"      = "latest"
-"brew:fd"       = "latest"
-"brew:fzf"      = "latest"
-"brew:gh"       = "latest"
-"brew:git"      = "latest"
-"brew:just"     = "latest"
-"brew:jq"       = "latest"
-"brew:mise"     = "latest"
-"brew:neovim"   = "latest"
-"brew:ripgrep"  = "latest"
-"brew:starship" = "latest"
-"brew:tmux"     = "latest"
-"brew:uv"       = "latest"
-"brew:yazi"     = "latest"
-"brew:zoxide"   = "latest"
+atuin    = "latest"
+bat      = "latest"
+eza      = "latest"
+fd       = { names = { apt = "fd-find" } }
+fzf      = "latest"
+gh       = "latest"
+git      = "latest"
+just     = "latest"
+jq       = "latest"
+mise     = { os = "macos" }
+neovim   = "latest"
+ripgrep  = "latest"
+starship = "latest"
+tmux     = "latest"
+zoxide   = "latest"
+zsh      = "latest"
 
 "brew-cask:docker-desktop" = { os = "macos" }
 "brew-cask:ghostty"        = { os = "macos" }
@@ -31,9 +30,6 @@ dotfile_groups = ["home", "ghostty", "zsh", "starship", "atuin", "mise"]
 "brew-cask:obsidian"       = { os = "macos" }
 "brew-cask:spotify"        = { os = "macos" }
 "brew-cask:zed"            = { os = "macos" }
-
-"apt:git" = { os = "linux" }
-"apt:zsh" = { os = "linux" }
 
 [bootstrap.repos]
 "~/.antidote" = { url = "https://github.com/mattmc3/antidote.git" }
